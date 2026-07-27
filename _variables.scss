@@ -1,0 +1,107 @@
+// ===========================
+// Color Variables
+// ===========================
+$primary-color: #007bff;
+$secondary-color: #6c757d;
+$accent-color: #963c3c;
+$success-color: #28a745;
+$danger-color: #dc3545;
+
+// Background & Text Colors
+$body-bg-color: #ffffff;
+$body-text-color: #333333;
+$heading-color: #1a1a1a;
+$light-bg: #f8f9fa;
+$dark-bg: #343a40;
+
+// Link Colors
+$link-color: #007bff;
+$link-hover-color: #0056b3;
+
+// Navigation Colors
+$nav-bg-color: $primary-color;
+$nav-text-color: #ffffff;
+$nav-hover-bg: darken($primary-color, 10%);
+
+// Border & Shadow
+$border-color: #dee2e6;
+$shadow-light: 0 2px 4px rgba(0, 0, 0, 0.1);
+$shadow-medium: 0 4px 8px rgba(0, 0, 0, 0.15);
+$shadow-dark: 0 8px 16px rgba(0, 0, 0, 0.2);
+
+// ===========================
+// Typography Variables
+// ===========================
+$font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+$font-family-mono: 'Courier New', monospace;
+
+// Font Sizes
+$font-size-base: 16px;
+$font-size-xs: 12px;
+$font-size-sm: 14px;
+$font-size-lg: 18px;
+$font-size-xl: 20px;
+$font-size-xxl: 24px;
+
+// Heading Sizes
+$heading-h1: 36px;
+$heading-h2: 28px;
+$heading-h3: 24px;
+$heading-h4: 20px;
+$heading-h5: 18px;
+$heading-h6: 16px;
+
+// Font Weights
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Line Heights
+$line-height-tight: 1.2;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.8;
+
+// ===========================
+// Spacing Variables
+// ===========================
+$spacer: 8px;
+$space-xs: $spacer * 0.5;    // 4px
+$space-sm: $spacer * 1;      // 8px
+$space-md: $spacer * 2;      // 16px
+$space-lg: $spacer * 3;      // 24px
+$space-xl: $spacer * 4;      // 32px
+$space-xxl: $spacer * 6;     // 48px
+
+// Padding & Margin
+$padding-small: 8px 12px;
+$padding-medium: 12px 16px;
+$padding-large: 16px 24px;
+
+// ===========================
+// Layout Variables
+// ===========================
+$border-radius: 4px;
+$border-radius-lg: 8px;
+$border-radius-full: 50%;
+
+$border-width: 1px;
+$border-width-thick: 2px;
+
+// ===========================
+// Responsive Breakpoints
+// ===========================
+$breakpoint-xs: 320px;
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+$breakpoint-xxl: 1400px;
+
+// ===========================
+// Transitions & Animations
+// ===========================
+$transition-fast: 0.15s;
+$transition-base: 0.3s;
+$transition-slow: 0.5s;
+$transition-timing: ease-in-out;
